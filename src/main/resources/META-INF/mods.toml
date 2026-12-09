@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+
+[[mods]]
+modId="triantime"
+version="1.0.0"
+displayName="Trian Time"
+authors="YourNameHere"
+description='''Adds the 36-hour day: Day (8:00-19:59), Night (20:00-31:59) and Trian (32:00-7:59).
+Announces each phase in chat and adds the /trian command.'''
+
+[[dependencies.triantime]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.triantime]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"
